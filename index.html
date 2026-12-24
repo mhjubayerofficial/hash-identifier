@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hash Identifier — MH Jubayer</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
+  textarea { font-family: ui-monospace, monospace; font-size: .9rem; padding: .5rem; width: 100%; box-sizing: border-box; }
+  button { font-size: 1rem; padding: .5rem 1rem; cursor: pointer; margin: .4rem .3rem 0 0; }
+  .error { color: #b00020; }
+  code { background: #f4f4f4; border-radius: .3rem; padding: .1rem .3rem; }
+  .card { border: 1px solid #ddd; border-radius: .5rem; padding: .8rem 1rem; margin: .8rem 0; }
+  .status { font-weight: 600; }
+</style>
+</head>
+<body>
+<h1>🛡️ Hash Identifier</h1>
+<p>Paste a mystery hash and find out <strong>what format it looks like</strong>
+and whether that format is safe to rely on today. Identification only —
+nothing is cracked, looked up or sent anywhere; everything runs in this
+page. Only analyse hashes from systems you own or are authorised to test.</p>
+
+<label>Hash string
+  <textarea id="input" rows="3" spellcheck="false"
+    placeholder="e.g. 5d41402abc4b2a76b9719d911017c592"></textarea>
+</label>
+<div>
+  <button id="identify">Identify</button>
+  <button id="sample-md5">Sample: MD5 shape</button>
+  <button id="sample-sha256">Sample: SHA-256 shape</button>
+  <button id="sample-bcrypt">Sample: bcrypt shape</button>
+</div>
+<div id="out"></div>
+
+<p>Built in public by <a href="https://github.com/mhjubayerofficial">MH Jubayer</a>
+while studying Computer Network and Protocol Technology and building a career
+in cybersecurity.</p>
+
+<script type="module" src="./demo.js"></script>
+</body>
+</html>
